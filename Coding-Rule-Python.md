@@ -1,4 +1,5 @@
-コーディングルール
+## コーディングルール
+### 個別プロジェクトのルールが優先します
 
 - import * は使用しない
 
@@ -11,3 +12,8 @@
 
 - Google Coding Standard
     https://google.github.io/styleguide/pyguide.html
+
+
+- 推奨モジュール
+パイプライン
+[luigi](https://github.com/spotify/luigi)

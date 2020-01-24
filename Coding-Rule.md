@@ -1,0 +1,13 @@
+コーディングルール
+
+- import * は使用しない
+
+その他 コーディングルールは以下のルールを参考にする
+
+優先順位順
+
+- PEP8 ただし、1知行 80文字->120文字
+    https://www.python.org/dev/peps/pep-0008/
+
+- Google Coding Standard
+    https://google.github.io/styleguide/pyguide.html

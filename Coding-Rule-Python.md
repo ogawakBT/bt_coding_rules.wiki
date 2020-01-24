@@ -1,5 +1,6 @@
-## コーディングルール
-### 個別プロジェクトのルールが優先します
+個別プロジェクトのルールが優先します
+
+### コーディングルール
 
 - import * は使用しない
 
@@ -14,6 +15,6 @@
     https://google.github.io/styleguide/pyguide.html
 
 
-- 推奨モジュール
-パイプライン
+### 推奨モジュール
+- パイプライン
 [luigi](https://github.com/spotify/luigi)

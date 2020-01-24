@@ -8,7 +8,7 @@
 
 優先順位順
 
-- PEP8 ただし、1知行 80文字->120文字
+- PEP8 ただし、1行 80文字->120文字
     https://www.python.org/dev/peps/pep-0008/
 
 - Google Coding Standard

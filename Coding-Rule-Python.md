@@ -28,6 +28,8 @@
 - Google Coding Standard
     https://google.github.io/styleguide/pyguide.html
 
+### 使用 IDE 
+ PyCharmを使用する事
 
 ### 推奨モジュール
 - パイプライン

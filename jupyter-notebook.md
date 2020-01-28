@@ -1,6 +1,6 @@
 jupyter-notebook
 
-1st always should be this
+1st cell always should be this
 
 ```
 ! hostname

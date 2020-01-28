@@ -7,4 +7,6 @@
 
 - 推奨文献
 
-  - _The Art of Readable Code: Simple and Practical Techniques for Writing Better Code_, Dustin Boswell, Trevor Foucher 
+  - The Art of Readable Code: Simple and Practical Techniques for Writing Better Code_, Dustin Boswell, Trevor Foucher 
+
+    (pdf The Art of Readable Codeでググってみよう)

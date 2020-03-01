@@ -40,7 +40,13 @@
 
 - ```from skimage import io as skio```　にする
 
-  理由は ioは他のモジュールもあるから混同を防ぐため。その他混同しやすい、サブモジュール、関数は別名をつけること ```skimage.segmentation.label``` => ```sklabel``` など
+  理由は ioは他のモジュールもあるから混同を防ぐため。その他混同しやすい、サブモジュール、関数は別名をつけること 
+  
+  e.g.
+
+  ```from skimage.segmentation import label as sklabel``` 
+
+  ```from skimage import io as skio```
 
 
 ### 明記されてない場合

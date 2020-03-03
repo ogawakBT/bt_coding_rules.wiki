@@ -20,22 +20,21 @@
 
 - print文ではなくloggingを使用すること
 
-loggerは関数外でも関数内でもよい（2020.03現在）
+    loggerは関数外でも関数内でもよい（2020.03現在）
 
 ```
-from logging import getLogger
+    from logging import getLogger
 
-logger = getLogger(__name__)
-...
     logger = getLogger(__name__)
+    (or)
+...
+        logger = getLogger(__name__)
 ...
 ```
 
 - pythonは原則 3系を使用。 3.6以降を推奨（2020.Jan）
 
 - requirements.txt をつける事 
-
-- import * は使用しない
 
 - 実行用スクリプトには ```if __name__ == '__main__': ``` を使用する
 
@@ -53,6 +52,8 @@ logger = getLogger(__name__)
 
 ### モジュールのインポート
 
+- import * は使用しない
+
 - ```from skimage import io as skio```　にする
 
   理由は ioは他のモジュールもあるから混同を防ぐため。その他混同しやすい、サブモジュール、関数は別名をつけること 
@@ -63,6 +64,13 @@ logger = getLogger(__name__)
 
   ```from skimage import io as skio```
 
+- import の順番
+
+    基本モジュール
+
+    pip, condaでインストールされたモジュール
+
+    自分が書いたモジュール
 
 ### 明記されてない場合
 

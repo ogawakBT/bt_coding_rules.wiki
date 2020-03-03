@@ -16,6 +16,21 @@
 
 ### コーディングルール
 
+- コード中のコメント、ログなどの出力には英語を使用すること
+
+- print文ではなくloggingを使用すること
+
+loggerは関数外でも関数内でもよい（2020.03現在）
+
+```
+from logging import getLogger
+
+logger = getLogger(__name__)
+...
+    logger = getLogger(__name__)
+...
+```
+
 - pythonは原則 3系を使用。 3.6以降を推奨（2020.Jan）
 
 - requirements.txt をつける事 

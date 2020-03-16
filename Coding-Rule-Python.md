@@ -64,6 +64,20 @@
 
   ```from skimage import io as skio```
 
+- import のやり方は開発者の裁量にまかせる事にする。ただし、相対インポートは可能なかぎり回避すること。また、あまりにも一般的な関数名 (all, any) で衝突のおそれがあるものはモジュールのインポートに留める事
+
+```
+  どちらでも良い
+
+　from sklearn.filters import gaussian
+  gaussian()
+  ...
+
+  import sklearn
+
+  sklearn.filter.gaussian()
+```
+
 - import の順番
 
     基本モジュール
@@ -83,6 +97,10 @@
 
 - Google Coding Standard
     https://google.github.io/styleguide/pyguide.html
+
+- The Hitchhiker’s Guide to Python 
+    https://docs.python-guide.org/
+
 
 ### 開発環境 
 

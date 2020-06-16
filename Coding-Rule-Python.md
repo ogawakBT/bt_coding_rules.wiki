@@ -111,3 +111,9 @@
 ### 推奨モジュール
 - パイプライン
 [luigi](https://github.com/spotify/luigi)
+
+### 推奨データフォーマット
+
+HDF
+
+画像のjpeg保存は可能なかぎり避ける事（jpegが非可逆圧縮である為）
